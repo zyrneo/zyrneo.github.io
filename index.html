@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="呂姿穎的人工智慧作品集" />
+  <title>呂姿穎 — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700;900&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>.reveal-item{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal-item.visible{opacity:1;transform:none}</style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#top">T.Y.L<span>★</span></a>
+    <nav><a href="#news">NEWS</a><a href="#works">WORKS</a><a href="#bio">BIO</a><a href="#contact">CONTACT</a></nav>
+    <div class="site-actions">
+      <button id="language-toggle" type="button">中 / EN</button>
+      <button id="theme-toggle" type="button" aria-label="切換深淺色">◐</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="edition">PORTFOLIO / 2025—</p>
+      <div class="hero-title">
+        <p class="hero-jp">未完成の信号</p>
+        <h1>TZU-YING LU<span>.</span></h1>
+      </div>
+      <div class="hero-side">
+        <!-- 將 div 換成 <img class="portrait" src="your-photo.jpg" alt="呂姿穎"> 即可放入大頭貼 -->
+        <div class="portrait" role="img" aria-label="個人照片預留位置"><b>ZY</b></div>
+        <p data-zh="人工智慧系學生，臺北，臺灣" data-en="AI Student, Taipei, Taiwan">人工智慧系學生，臺北，臺灣</p>
+      </div>
+      <div class="hero-bottom">
+        <p data-zh="從資料、演算法與好奇心出發，持續製作能與世界產生連結的事。" data-en="Working with data, algorithms, and curiosity to make things that connect with the world.">從資料、演算法與好奇心出發，持續製作能與世界產生連結的事。</p>
+        <a href="#works" class="circle-arrow" aria-label="查看作品">↓</a>
+      </div>
+      <div class="sun" aria-hidden="true"></div>
+    </section>
+
+    <section class="ticker" aria-label="關鍵字">
+      <div>ARTIFICIAL INTELLIGENCE — MACHINE LEARNING — NLP — COMPUTER VISION — ARTIFICIAL INTELLIGENCE — MACHINE LEARNING — NLP — COMPUTER VISION —</div>
+    </section>
+
+    <section class="news section" id="news">
+      <div class="section-label"><span>01</span><h2>NEWS</h2></div>
+      <div class="news-list">
+        <article><time>2025.06</time><p data-zh="完成智慧影像辨識系統的模型評估與部署。" data-en="Completed model evaluation and deployment for an intelligent image-recognition system.">完成智慧影像辨識系統的模型評估與部署。</p><b>NEW</b></article>
+        <article><time>2025.03</time><p data-zh="開始研究中文情緒分析與 Transformer 微調策略。" data-en="Started research on Chinese sentiment analysis and Transformer fine-tuning.">開始研究中文情緒分析與 Transformer 微調策略。</p></article>
+        <article><time>2024.12</time><p data-zh="個人化健康預測專題完成 API 原型。" data-en="Released an API prototype for a personalized health-prediction project.">個人化健康預測專題完成 API 原型。</p></article>
+      </div>
+    </section>
+
+    <section class="works section" id="works">
+      <div class="section-label"><span>02</span><h2>WORKS</h2></div>
+      <div class="work-cards">
+        <article class="work-card card-one"><div class="card-art"><span>01</span><strong>VISION / SYS</strong></div><div><p class="work-type">COMPUTER VISION · PYTORCH</p><h3 data-zh="智慧影像辨識系統" data-en="Intelligent Image Recognition">智慧影像辨識系統</h3><p data-zh="從資料增強到模型評估，探索電腦視覺在真實情境的應用。" data-en="From augmentation to evaluation, exploring computer vision in real-world contexts.">從資料增強到模型評估，探索電腦視覺在真實情境的應用。</p></div></article>
+        <article class="work-card card-two"><div class="card-art"><span>02</span><strong>言葉 / DATA</strong></div><div><p class="work-type">NLP · TRANSFORMER</p><h3 data-zh="中文情緒分析" data-en="Chinese Sentiment Analysis">中文情緒分析</h3><p data-zh="以文本與模型理解情緒，研究前處理與微調策略。" data-en="Understanding sentiment through text and models, with preprocessing and fine-tuning.">以文本與模型理解情緒，研究前處理與微調策略。</p></div></article>
+        <article class="work-card card-three"><div class="card-art"><span>03</span><strong>HEALTH / API</strong></div><div><p class="work-type">ML · FASTAPI</p><h3 data-zh="個人化健康預測" data-en="Personalized Health Prediction">個人化健康預測</h3><p data-zh="結合資料分析、機器學習與 API 的實作專題。" data-en="An implementation bringing data analysis, machine learning, and an API together.">結合資料分析、機器學習與 API 的實作專題。</p></div></article>
+      </div>
+    </section>
+
+    <section class="bio section" id="bio">
+      <div class="section-label"><span>03</span><h2>BIO</h2></div>
+      <div class="bio-copy">
+        <p class="statement" data-zh="我相信技術的價值，來自它是否能讓人更清楚地看見問題。" data-en="I believe technology matters when it helps people see problems more clearly.">我相信技術的價值，來自它是否能讓人更清楚地看見問題。</p>
+        <div><p data-zh="我目前主修人工智慧，持續學習機器學習、自然語言處理與電腦視覺，也關注公平性、可解釋性與負責任的 AI。" data-en="I study Artificial Intelligence, with ongoing work in machine learning, NLP, and computer vision. I also care about fairness, interpretability, and responsible AI.">我目前主修人工智慧，持續學習機器學習、自然語言處理與電腦視覺，也關注公平性、可解釋性與負責任的 AI。</p><ul><li>Python / SQL / Git</li><li>PyTorch / TensorFlow</li><li>Data Visualization</li><li>Model Deployment</li></ul></div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <p>LET'S MAKE SOME NOISE.</p>
+      <h2 data-zh="一起把想法，做成真的。" data-en="Let's turn ideas into something real.">一起把想法，做成真的。</h2>
+      <a href="mailto:hello@yourname.com">hello@yourname.com <span>↗</span></a>
+      <div class="footer-meta"><span>© 2025 TZU-YING LU</span><div><a href="#">GITHUB</a><a href="#">LINKEDIN</a><a href="#">SCHOLAR</a></div></div>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
